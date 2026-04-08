@@ -1,0 +1,9 @@
+name = "benefits-utilization-analytics"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dashboard/dist"
+
+[build]
+command = "cd dashboard && npm install && npm run build"
+
+[site]
+bucket = "dashboard/dist"

@@ -1,0 +1,26 @@
+employer_id,employer_name,industry,employee_count,plan_tier,contract_start_date,annual_contract_value,region
+EMP001,Company A,Retail,5000,Standard,2023-05-04,520000,Northeast
+EMP002,Company B,Media,200,Premium,2023-11-10,22000,Southeast
+EMP003,Company C,Technology,1000,Premium,2023-01-15,186000,West
+EMP004,Company D,Manufacturing,100,Standard,2023-07-18,10300,Midwest
+EMP005,Company E,Financial Services,200,Essential,2023-05-14,29600,West
+EMP006,Company F,Manufacturing,100,Essential,2023-02-11,18800,Southeast
+EMP007,Company G,Media,2500,Standard,2023-10-03,222500,Northeast
+EMP008,Company H,Manufacturing,5000,Premium,2023-02-14,460000,Southwest
+EMP009,Company I,Financial Services,500,Premium,2023-10-03,46500,Midwest
+EMP010,Company J,Financial Services,500,Standard,2023-09-29,43500,West
+EMP011,Company K,Manufacturing,5000,Standard,2023-08-30,655000,Southeast
+EMP012,Company L,Education,5000,Essential,2023-01-18,430000,West
+EMP013,Company M,Technology,2500,Premium,2023-08-10,237500,Midwest
+EMP014,Company N,Media,1000,Essential,2023-08-30,185000,Northeast
+EMP015,Company O,Retail,100,Standard,2023-01-09,18700,West
+EMP016,Company P,Education,200,Standard,2023-02-01,36200,West
+EMP017,Company Q,Technology,100,Premium,2023-05-03,9100,West
+EMP018,Company R,Education,50,Premium,2023-02-22,9650,Southeast
+EMP019,Company S,Retail,100,Standard,2023-02-14,10000,Southeast
+EMP020,Company T,Technology,100,Essential,2023-04-30,16500,Southwest
+EMP021,Company U,Education,5000,Premium,2023-10-23,855000,Southwest
+EMP022,Company V,Media,500,Standard,2023-11-03,93500,Northeast
+EMP023,Company W,Education,500,Standard,2023-05-22,58000,West
+EMP024,Company X,Manufacturing,5000,Essential,2023-09-07,445000,Northeast
+EMP025,Company Y,Healthcare,50,Essential,2023-12-04,9600,Northeast

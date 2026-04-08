@@ -1,0 +1,13 @@
+benefit_id,benefit_name,category,tier_required,unit_cost
+BEN01,Fertility Consultation,fertility,Essential,250
+BEN02,IVF Cycle Coverage,fertility,Premium,15000
+BEN03,Egg Freezing,fertility,Premium,8000
+BEN04,Adoption Support,family_building,Standard,5000
+BEN05,Gestational Carrier,family_building,Premium,12000
+BEN06,Prenatal Care Package,pregnancy,Essential,1500
+BEN07,Postpartum Support,pregnancy,Essential,800
+BEN08,Menopause Support,menopause,Standard,600
+BEN09,Mental Health Counseling,wellness,Essential,200
+BEN10,Fertility Education,education,Essential,0
+BEN11,Male Factor Assessment,fertility,Standard,500
+BEN12,Hormone Testing,fertility,Essential,350

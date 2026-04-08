@@ -1,0 +1,12 @@
+benefits_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: "{{ env_var('DB_USER', 'nickhidalgo') }}"
+      password: "{{ env_var('DB_PASSWORD', '') }}"
+      dbname: benefits_analytics
+      schema: public
+      threads: 4

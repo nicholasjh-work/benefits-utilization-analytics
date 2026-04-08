@@ -1,0 +1,135 @@
+version: 2
+
+models:
+  - name: stg_employers
+    columns:
+      - name: employer_id
+        tests:
+          - unique
+          - not_null
+      - name: plan_tier
+        tests:
+          - accepted_values:
+              values: ['Essential', 'Standard', 'Premium']
+
+  - name: stg_members
+    columns:
+      - name: member_id
+        tests:
+          - unique
+          - not_null
+      - name: employer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_employers')
+              field: employer_id
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['eligible', 'enrolled', 'activated', 'active_user', 'inactive', 'disenrolled']
+
+  - name: stg_benefits_catalog
+    columns:
+      - name: benefit_id
+        tests:
+          - unique
+          - not_null
+      - name: category
+        tests:
+          - accepted_values:
+              values: ['fertility', 'family_building', 'pregnancy', 'menopause', 'wellness', 'education']
+
+  - name: stg_enrollment_events
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: member_id
+        tests:
+          - not_null
+      - name: funnel_stage
+        tests:
+          - accepted_values:
+              values: ['invited', 'registered', 'profile_complete', 'activated', 'first_use']
+
+  - name: stg_utilization_events
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: benefit_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_benefits_catalog')
+              field: benefit_id
+
+  - name: int_enrollment_funnel
+    columns:
+      - name: employer_id
+        tests:
+          - not_null
+      - name: event_month
+        tests:
+          - not_null
+    tests:
+      - unique:
+          column_name: "employer_id || '-' || event_month"
+
+  - name: int_utilization_scoring
+    columns:
+      - name: member_id
+        tests:
+          - not_null
+      - name: engagement_index
+        tests:
+          - not_null
+
+  - name: int_financial_metrics
+    columns:
+      - name: employer_id
+        tests:
+          - not_null
+      - name: pmpm_cost
+        tests:
+          - not_null
+    tests:
+      - unique:
+          column_name: "employer_id || '-' || report_month"
+
+  - name: mart_finance_view
+    columns:
+      - name: employer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_product_view
+    columns:
+      - name: benefit_id
+        tests:
+          - not_null
+
+  - name: mart_cs_view
+    columns:
+      - name: employer_id
+        tests:
+          - unique
+          - not_null
+      - name: employer_health_score
+        tests:
+          - not_null
+      - name: renewal_risk
+        tests:
+          - accepted_values:
+              values: ['low', 'medium', 'high']
+
+  - name: mart_executive_kpis
+    columns:
+      - name: report_month
+        tests:
+          - unique
+          - not_null

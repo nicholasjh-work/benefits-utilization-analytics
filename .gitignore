@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+node_modules/
+target/
+dbt_packages/
+logs/
+output/
+*.log
+.DS_Store
+profiles.yml
+!profiles.yml.example
